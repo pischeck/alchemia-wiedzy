@@ -1,0 +1,61 @@
+Ogień;Podstawowy element;res/IkonyElementow/ogien.png
+
+Woda;Podstawowy element;res/IkonyElementow/woda.png
+
+Ziemia;Podstawowy element;res/IkonyElementow/ziemia.png
+
+Powietrze;Podstawowy element;res/IkonyElementow/powietrze.png
+
+Para;Para wodna to woda w stanie gazowym, która powstaje przy 100°C;res/IkonyElementow/para.png
+
+Energia;Energia to wielkość, którą można „przenieść” lub zamienić z jednej formy w inną, np. z chemicznej energii paliwa w energię cieplną płomienia i dalej w energię ruchu powietrza lub maszyn;res/IkonyElementow/energia.png
+
+Lawa;Lawa to stopiona skała wydobywająca się z wnętrza Ziemi podczas erupcji wulkanu, o temperaturze często powyżej 1000°C;res/IkonyElementow/lawa.png
+
+Deszcz;Deszcz powstaje, gdy para wodna w atmosferze skrapla się w chmurach w krople, które są już zbyt ciężkie, by unosić się w powietrzu;res/IkonyElementow/deszcz.png
+
+Błoto;Błoto to mieszanina wody i cząstek gleby, takie wilgotne środowisko sprzyja działalności mikroorganizmów i procesom rozkładu materii organicznej;res/IkonyElementow/bloto.png
+
+Proch;Klasyczny czarny proch składa się z około 75% saletry potasowej, 15% węgla drzewnego i 10% siarki;res/IkonyElementow/proch.png
+
+Cegła;Cegły powstają przez wypalanie gliny w temperaturach rzędu 900–1200°C, co trwale utwardza materiał i czyni go odpornym na warunki atmosferyczne;res/IkonyElementow/cegla.png
+
+Kamień;Kamienie i skały to zlepione minerały niektóre, jak granit, powstają z zastygłej magmy, inne jak piaskowiec z warstw sprasowanego piasku;res/IkonyElementow/kamien.png
+
+Piasek;Większość piasku na Ziemi zbudowana jest z krzemionki (SiO₂), tej samej substancji, z której produkuje się szkło;res/IkonyElementow/piasek.png
+
+Szkło;Szkło otrzymuje się przez stopienie piasku kwarcowego w bardzo wysokiej temperaturze i szybkie schłodzenie tak, by atomy nie ułożyły się w kryształ;res/IkonyElementow/szklo.png
+
+Metal;Metale dobrze przewodzą prąd i ciepło, ponieważ ich elektrony są częściowo swobodne i mogą łatwo się przemieszczać;res/IkonyElementow/metal.png
+
+Wiatr;Wiatr to ruch powietrza wywołany różnicami ciśnienia i temperatur, a jego energia jest dziś wykorzystywana w turbinach wiatrowych;res/IkonyElementow/wiatr.png
+
+Chmura;Chmury składają się z miliardów mikroskopijnych kropelek wody lub kryształków lodu zawieszonych w powietrzu;res/IkonyElementow/chmura.png
+
+Roślina;Rośliny w procesie fotosyntezy zamieniają energię światła w energię chemiczną, produkując tlen i cukry z dwutlenku węgla i wody;res/IkonyElementow/roslina.png
+
+Niebo;Niebo wydaje się niebieskie, bo cząsteczki powietrza silniej rozpraszają światło niebieskie niż czerwone (rozpraszanie Rayleigha);res/IkonyElementow/niebo.png
+
+Słońce;Słońce to gwiazda zasilana reakcjami syntezy jądrowej wodoru w hel, która dostarcza Ziemi niemal całej energii potrzebnej do życia;res/IkonyElementow/slonce.png
+
+Bagno;Bagna gromadzą wodę i materię organiczną, przez co są ważnym magazynem węgla, ale też źródłem gazów cieplarnianych jak metan;res/IkonyElementow/bagno.png
+
+Życie;Organizmy żywe od nieożywionej materii odróżnia m.in. zdolność do metabolizmu, wzrostu, reagowania na bodźce i rozmnażania się;res/IkonyElementow/zycie.png
+
+Człowiek;Ciało człowieka w ponad 60% składa się z wody, a większość masy pochodzi z zaledwie kilku pierwiastków: tlenu, węgla, wodoru, azotu, wapnia i fosforu;res/IkonyElementow/czlowiek.png
+
+Księżyc;Księżyc zawsze pokazuje Ziemi tę samą stronę, bo jego okres obrotu wokół własnej osi jest równy okresowi obiegu wokół Ziemi (rotacja synchroniczna);res/IkonyElementow/ksiezyc.png
+
+Tlen;Tlen stanowi około 21% powietrza i jest kluczowy zarówno dla oddychania komórkowego, jak i dla spalania;res/IkonyElementow/tlen.png
+
+Zimno;„Zimno” w fizyce oznacza po prostu niższą temperaturę, czyli mniejszą średnią energię kinetyczną cząsteczek danego ciała;res/IkonyElementow/zimno.png
+
+Prąd;Prąd elektryczny to uporządkowany ruch ładunków elektrycznych, najczęściej elektronów w przewodniku metalicznym;res/IkonyElementow/prad.png
+
+Żarówka;W klasycznej żarówce cienki drut żarowy nagrzewa się od przepływającego prądu do ponad 2000°C i świeci, ale większość energii zamienia się na ciepło, nie na światło;res/IkonyElementow/zarowka.png
+
+Burza;Podczas burzy w chmurach gromadzą się ładunki elektryczne wyładowanie między chmurą a ziemią może mieć napięcie setek milionów woltów;res/IkonyElementow/burza.png
+
+
+
+
